@@ -1,5 +1,25 @@
 # ManagerCare
 
+ManagerCare es una aplicación web para gestionar objetivos por categorías y registrar los puntos que consiguen los usuarios. El proyecto nació sobre JHipster 6.8 y lo retomé para modernizar una aplicación existente sin reescribirla desde cero.
+
+## Qué modernicé
+
+- **Backend:** migré a Java 21 y Spring Boot 3.5.9, incluida la transición a Jakarta. Actualicé PostgreSQL a la versión 17.
+- **Frontend:** llevé Angular a 15.2.10 por etapas y actualicé Jest a 29 para mantener las pruebas junto con los cambios de dependencias.
+- **Validación:** incorporé comprobaciones del backend con Maven y GitHub Actions. En la última etapa publicada del frontend se registraron 84 suites y 316 pruebas Jest correctas, además de la compilación de producción. Esa validación fue local; no forma parte del flujo de CI del backend.
+
+## Estado del proyecto
+
+`master` conserva Angular 15.2.10. La etapa de Angular 16 se cerró sin publicar cambios. El repositorio queda como muestra del trabajo de modernización, no como una aplicación en mantenimiento activo.
+
+- [Documentación de la modernización](docs/modernization)
+- [Última etapa publicada del frontend y sus comprobaciones](https://github.com/mmb-96/ManagerCare/pull/51)
+- [Flujo de CI del backend](.github/workflows/backend-ci.yml)
+
+## Guía técnica de referencia
+
+La guía original se conserva a continuación como referencia histórica. Algunas instrucciones proceden del proyecto generado con JHipster 6.8 y pueden no corresponder al entorno actual; no se ha vuelto a verificar el arranque desde cero para esta actualización del README.
+
 This application was generated using JHipster 6.8.0, you can find documentation and help at [https://www.jhipster.tech/documentation-archive/v6.8.0](https://www.jhipster.tech/documentation-archive/v6.8.0).
 
 ## Development
